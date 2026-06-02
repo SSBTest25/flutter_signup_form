@@ -214,7 +214,7 @@ class Signup extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Enter your password',
+                        'Re-Enter your password',
                         style: TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.w600,
